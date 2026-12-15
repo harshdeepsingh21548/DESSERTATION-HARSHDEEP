@@ -1,0 +1,272 @@
+Model,Variable,Coefficient
+Baseline,Intercept,11.731500235425813
+Baseline,total_floor_area_sqm,0.0052075298446011276
+Baseline,habitable_rooms,0.03617715853903221
+Baseline,habitable_rooms_missing,0.11126305392196499
+Baseline,new_build,0.04083425432997956
+Baseline,time_trend,0.0037173651312935596
+Baseline,property_type__Detached,0.5534143968128029
+Baseline,property_type__Semi-Detached,0.4066651981172608
+Baseline,property_type__Terraced,0.29792676713616123
+Baseline,tenure__Freehold,0.013783493786969192
+Baseline,construction_age_band__2007,-0.03504209632065591
+Baseline,construction_age_band__2009,0.027899657932570543
+Baseline,construction_age_band__2010,0.05186174434606894
+Baseline,construction_age_band__2011,0.031802701449559434
+Baseline,construction_age_band__2012,-0.04334094508377451
+Baseline,construction_age_band__2013,0.15178278839296822
+Baseline,construction_age_band__2014,0.03061040353781308
+Baseline,construction_age_band__2015,-0.06250807095915989
+Baseline,construction_age_band__2016,0.0816543128611974
+Baseline,construction_age_band__2017,0.14065383355197425
+Baseline,construction_age_band__2018,0.1706486917939798
+Baseline,construction_age_band__2019,0.2663105999578176
+Baseline,construction_age_band__2020,0.18195842256635747
+Baseline,construction_age_band__2021,0.2779623696029082
+Baseline,construction_age_band__2022,0.2178683369093204
+Baseline,construction_age_band__2023,0.22173723274235058
+Baseline,construction_age_band__2024,0.12127870013042363
+Baseline,construction_age_band__England and Wales: 1930-1949,0.031226095694099454
+Baseline,construction_age_band__England and Wales: 1950-1966,0.0031336271935113735
+Baseline,construction_age_band__England and Wales: 1967-1975,-0.023399764684766455
+Baseline,construction_age_band__England and Wales: 1976-1982,-0.020680963722558426
+Baseline,construction_age_band__England and Wales: 1983-1990,0.009151617777623154
+Baseline,construction_age_band__England and Wales: 1991-1995,0.009887782166010604
+Baseline,construction_age_band__England and Wales: 1996-2002,0.07545949061475465
+Baseline,construction_age_band__England and Wales: 2003-2006,0.06280353241144158
+Baseline,construction_age_band__England and Wales: 2007 onwards,0.11507255604139198
+Baseline,construction_age_band__England and Wales: 2007-2011,0.07210960126680721
+Baseline,construction_age_band__England and Wales: 2012 onwards,0.1281732430333387
+Baseline,construction_age_band__England and Wales: before 1900,0.008367778128548067
+Baseline,construction_age_band____OTHER_SPARSE__,0.04709524779209384
+Baseline,postcode_sector__M1 1,-0.09586921510511856
+Baseline,postcode_sector__M1 2,-0.068852173252896
+Baseline,postcode_sector__M1 3,0.012667309685086114
+Baseline,postcode_sector__M1 4,-0.02169883820894221
+Baseline,postcode_sector__M1 5,0.06192867072279978
+Baseline,postcode_sector__M1 6,0.03423082820720594
+Baseline,postcode_sector__M1 7,-0.09438813153700265
+Baseline,postcode_sector__M11 1,-0.7792219796987538
+Baseline,postcode_sector__M11 2,-0.756685443596767
+Baseline,postcode_sector__M11 3,-0.5457906126260856
+Baseline,postcode_sector__M11 4,-0.7579826685094695
+Baseline,postcode_sector__M12 4,-0.6515308460580044
+Baseline,postcode_sector__M12 5,-0.7371266317960159
+Baseline,postcode_sector__M12 6,-0.4822650080516123
+Baseline,postcode_sector__M13 0,-0.6568696385296282
+Baseline,postcode_sector__M13 9,-0.48299951192342516
+Baseline,postcode_sector__M14 4,-0.6535769020936334
+Baseline,postcode_sector__M14 5,-0.45826358009081913
+Baseline,postcode_sector__M14 6,-0.37961448561298256
+Baseline,postcode_sector__M14 7,-0.5175069806716635
+Baseline,postcode_sector__M15 5,-0.3811194939424337
+Baseline,postcode_sector__M15 6,-0.31145511378472446
+Baseline,postcode_sector__M16 0,-0.18383384816202009
+Baseline,postcode_sector__M16 7,-0.49418376941552766
+Baseline,postcode_sector__M16 8,-0.2652806771546037
+Baseline,postcode_sector__M16 9,-0.10260968524263439
+Baseline,postcode_sector__M18 7,-0.7383694407771071
+Baseline,postcode_sector__M18 8,-0.8218905027100687
+Baseline,postcode_sector__M19 1,-0.33403690586934076
+Baseline,postcode_sector__M19 2,-0.37681592214618764
+Baseline,postcode_sector__M19 3,-0.47015618633253864
+Baseline,postcode_sector__M2 1,-0.048259592299595644
+Baseline,postcode_sector__M2 6,0.43257874327257834
+Baseline,postcode_sector__M20 1,-0.11675240968714307
+Baseline,postcode_sector__M20 2,0.09069396644036073
+Baseline,postcode_sector__M20 3,-0.0403218466043135
+Baseline,postcode_sector__M20 4,-0.18424797900986653
+Baseline,postcode_sector__M20 5,-0.06648632245249159
+Baseline,postcode_sector__M20 6,0.027520363215969505
+Baseline,postcode_sector__M21 0,-0.05440369342632346
+Baseline,postcode_sector__M21 7,-0.22674494865324996
+Baseline,postcode_sector__M21 8,0.09243766443015301
+Baseline,postcode_sector__M21 9,0.07146588271135862
+Baseline,postcode_sector__M22 0,-0.556750282752978
+Baseline,postcode_sector__M22 1,-0.560017628495703
+Baseline,postcode_sector__M22 4,-0.34580876343843475
+Baseline,postcode_sector__M22 5,-0.4308308726367078
+Baseline,postcode_sector__M22 8,-0.6049094429119756
+Baseline,postcode_sector__M22 9,-0.6170087300767604
+Baseline,postcode_sector__M23 0,-0.41386345423783794
+Baseline,postcode_sector__M23 1,-0.504821759365019
+Baseline,postcode_sector__M23 2,-0.5669362313054184
+Baseline,postcode_sector__M23 9,-0.34448324801961006
+Baseline,postcode_sector__M3 1,0.12416618124253395
+Baseline,postcode_sector__M3 3,0.030165352695909572
+Baseline,postcode_sector__M3 4,0.04029134105122173
+Baseline,postcode_sector__M33 3,-0.24973865939680404
+Baseline,postcode_sector__M4 1,-0.05135294485378682
+Baseline,postcode_sector__M4 4,-0.07317505355755854
+Baseline,postcode_sector__M4 5,-0.017830293665767466
+Baseline,postcode_sector__M4 6,-0.09328272533292037
+Baseline,postcode_sector__M4 7,-0.20923259108767436
+Baseline,postcode_sector__M40 0,-0.6837909217611062
+Baseline,postcode_sector__M40 1,-0.7924490066076364
+Baseline,postcode_sector__M40 2,-0.7455112087328937
+Baseline,postcode_sector__M40 3,-0.6352514143904023
+Baseline,postcode_sector__M40 5,-0.723033108482908
+Baseline,postcode_sector__M40 7,-0.5592474589961394
+Baseline,postcode_sector__M40 8,-0.847334141305219
+Baseline,postcode_sector__M40 9,-0.8137164385253508
+Baseline,postcode_sector__M7 4,-0.7125427588859262
+Baseline,postcode_sector__M8 0,-0.8433081309506523
+Baseline,postcode_sector__M8 4,-0.6203334986884792
+Baseline,postcode_sector__M8 5,-0.7991374408009163
+Baseline,postcode_sector__M8 8,-0.7117373918031709
+Baseline,postcode_sector__M8 9,-0.7785432375679375
+Baseline,postcode_sector__M9 0,-0.6888934220508451
+Baseline,postcode_sector__M9 4,-0.8656897945053881
+Baseline,postcode_sector__M9 5,-0.9239548396904502
+Baseline,postcode_sector__M9 6,-0.7359325320254962
+Baseline,postcode_sector__M9 7,-0.6826726551834186
+Baseline,postcode_sector__M9 8,-0.7936731496657581
+Baseline,postcode_sector__WA15 7,-0.15293371675747575
+Baseline,postcode_sector____OTHER_SPARSE__,-0.07122029654772433
+Baseline,sale_month__1,-0.004536758241919681
+Baseline,sale_month__10,0.007805199747896785
+Baseline,sale_month__11,0.006038845198003559
+Baseline,sale_month__12,0.00027345275316909
+Baseline,sale_month__2,-0.01012480765497746
+Baseline,sale_month__4,-0.011142506393196847
+Baseline,sale_month__5,-0.01099036666422936
+Baseline,sale_month__6,0.017422226890502875
+Baseline,sale_month__7,0.010608968833456
+Baseline,sale_month__8,-0.007953678816988469
+Baseline,sale_month__9,0.01712092616344764
+Extended,Intercept,11.649157654176422
+Extended,total_floor_area_sqm,0.005221005709078378
+Extended,habitable_rooms,0.03667736710664426
+Extended,habitable_rooms_missing,0.10348784922862592
+Extended,new_build,0.04027676177727377
+Extended,time_trend,0.0036647994885629087
+Extended,property_type__Detached,0.5544693195485721
+Extended,property_type__Semi-Detached,0.40705808389685516
+Extended,property_type__Terraced,0.297165311141257
+Extended,tenure__Freehold,0.014300999949556303
+Extended,construction_age_band__2007,-0.04717006861837025
+Extended,construction_age_band__2009,0.010483789520519093
+Extended,construction_age_band__2010,0.029831646043702698
+Extended,construction_age_band__2011,0.014426844228089819
+Extended,construction_age_band__2012,-0.06251885284524272
+Extended,construction_age_band__2013,0.1316892994008726
+Extended,construction_age_band__2014,0.010831684748849657
+Extended,construction_age_band__2015,-0.08365568256071099
+Extended,construction_age_band__2016,0.05973928447080168
+Extended,construction_age_band__2017,0.12211963821860505
+Extended,construction_age_band__2018,0.14858187551059865
+Extended,construction_age_band__2019,0.23979334646032835
+Extended,construction_age_band__2020,0.16142869852075226
+Extended,construction_age_band__2021,0.2573535864411316
+Extended,construction_age_band__2022,0.1973894546689272
+Extended,construction_age_band__2023,0.19823843594474577
+Extended,construction_age_band__2024,0.09045460437224162
+Extended,construction_age_band__England and Wales: 1930-1949,0.02791669624204207
+Extended,construction_age_band__England and Wales: 1950-1966,-0.0013740178035885897
+Extended,construction_age_band__England and Wales: 1967-1975,-0.026658730621902382
+Extended,construction_age_band__England and Wales: 1976-1982,-0.03008663460431102
+Extended,construction_age_band__England and Wales: 1983-1990,-0.000658730630648835
+Extended,construction_age_band__England and Wales: 1991-1995,-0.0015983889317660316
+Extended,construction_age_band__England and Wales: 1996-2002,0.06097692012589761
+Extended,construction_age_band__England and Wales: 2003-2006,0.04433123986493167
+Extended,construction_age_band__England and Wales: 2007 onwards,0.09372927653084999
+Extended,construction_age_band__England and Wales: 2007-2011,0.05131347053280649
+Extended,construction_age_band__England and Wales: 2012 onwards,0.10567674810469631
+Extended,construction_age_band__England and Wales: before 1900,0.009996695273166822
+Extended,construction_age_band____OTHER_SPARSE__,0.03154892983515467
+Extended,postcode_sector__M1 1,-0.09015129640539327
+Extended,postcode_sector__M1 2,-0.058362059637215746
+Extended,postcode_sector__M1 3,0.010603486769904719
+Extended,postcode_sector__M1 4,-0.01843729202595447
+Extended,postcode_sector__M1 5,0.0618151648508182
+Extended,postcode_sector__M1 6,0.03976034377805737
+Extended,postcode_sector__M1 7,-0.1003751519401454
+Extended,postcode_sector__M11 1,-0.7800226733044232
+Extended,postcode_sector__M11 2,-0.7590330303030699
+Extended,postcode_sector__M11 3,-0.547500691156164
+Extended,postcode_sector__M11 4,-0.7571448058056017
+Extended,postcode_sector__M12 4,-0.6504446439166418
+Extended,postcode_sector__M12 5,-0.7368592711912118
+Extended,postcode_sector__M12 6,-0.4885829262322996
+Extended,postcode_sector__M13 0,-0.6545846373602906
+Extended,postcode_sector__M13 9,-0.4885087754523688
+Extended,postcode_sector__M14 4,-0.6548790148047283
+Extended,postcode_sector__M14 5,-0.45892999726905753
+Extended,postcode_sector__M14 6,-0.3781149130054694
+Extended,postcode_sector__M14 7,-0.5180723744600099
+Extended,postcode_sector__M15 5,-0.38099748278246065
+Extended,postcode_sector__M15 6,-0.3130709952564816
+Extended,postcode_sector__M16 0,-0.18448412555294105
+Extended,postcode_sector__M16 7,-0.4933770263288471
+Extended,postcode_sector__M16 8,-0.2648912961982034
+Extended,postcode_sector__M16 9,-0.10115377940024994
+Extended,postcode_sector__M18 7,-0.7394203691275627
+Extended,postcode_sector__M18 8,-0.8213028074889975
+Extended,postcode_sector__M19 1,-0.33726823409784956
+Extended,postcode_sector__M19 2,-0.3755533122727084
+Extended,postcode_sector__M19 3,-0.4696475770171177
+Extended,postcode_sector__M2 1,-0.01934367712045504
+Extended,postcode_sector__M2 6,0.40962724437139597
+Extended,postcode_sector__M20 1,-0.11759251764731708
+Extended,postcode_sector__M20 2,0.08846762525480045
+Extended,postcode_sector__M20 3,-0.043082942096502944
+Extended,postcode_sector__M20 4,-0.18602678266448325
+Extended,postcode_sector__M20 5,-0.06859829710409848
+Extended,postcode_sector__M20 6,0.026024846341082746
+Extended,postcode_sector__M21 0,-0.052464866037124025
+Extended,postcode_sector__M21 7,-0.23003382872059472
+Extended,postcode_sector__M21 8,0.09202983924575234
+Extended,postcode_sector__M21 9,0.07151862481724244
+Extended,postcode_sector__M22 0,-0.5600604493588782
+Extended,postcode_sector__M22 1,-0.5630602677473653
+Extended,postcode_sector__M22 4,-0.34632871680025623
+Extended,postcode_sector__M22 5,-0.43272243988230696
+Extended,postcode_sector__M22 8,-0.6072051721886889
+Extended,postcode_sector__M22 9,-0.618290491210225
+Extended,postcode_sector__M23 0,-0.415365556196306
+Extended,postcode_sector__M23 1,-0.506047328157083
+Extended,postcode_sector__M23 2,-0.567576929610039
+Extended,postcode_sector__M23 9,-0.34539768363158635
+Extended,postcode_sector__M3 1,0.1243030578168462
+Extended,postcode_sector__M3 3,0.028652167464757294
+Extended,postcode_sector__M3 4,0.04014450428159544
+Extended,postcode_sector__M33 3,-0.24933101221534282
+Extended,postcode_sector__M4 1,-0.05206681748698923
+Extended,postcode_sector__M4 4,-0.07097889699889376
+Extended,postcode_sector__M4 5,-0.014036391786058866
+Extended,postcode_sector__M4 6,-0.08791885105153685
+Extended,postcode_sector__M4 7,-0.2059974606263274
+Extended,postcode_sector__M40 0,-0.685127880915064
+Extended,postcode_sector__M40 1,-0.7932842723761295
+Extended,postcode_sector__M40 2,-0.7494602347053558
+Extended,postcode_sector__M40 3,-0.6358265144512052
+Extended,postcode_sector__M40 5,-0.7254081871144265
+Extended,postcode_sector__M40 7,-0.5615688811567193
+Extended,postcode_sector__M40 8,-0.8506543747678541
+Extended,postcode_sector__M40 9,-0.8119436376418576
+Extended,postcode_sector__M7 4,-0.712402680779495
+Extended,postcode_sector__M8 0,-0.842769682610693
+Extended,postcode_sector__M8 4,-0.6220539075698408
+Extended,postcode_sector__M8 5,-0.7979492791134251
+Extended,postcode_sector__M8 8,-0.7131924975138739
+Extended,postcode_sector__M8 9,-0.7790008053626704
+Extended,postcode_sector__M9 0,-0.6892588026954958
+Extended,postcode_sector__M9 4,-0.8644970166445975
+Extended,postcode_sector__M9 5,-0.9265459415148858
+Extended,postcode_sector__M9 6,-0.7370362561818683
+Extended,postcode_sector__M9 7,-0.6834271351546523
+Extended,postcode_sector__M9 8,-0.7934568852640568
+Extended,postcode_sector__WA15 7,-0.15199844706768773
+Extended,postcode_sector____OTHER_SPARSE__,-0.06095941584771247
+Extended,sale_month__1,-0.004841377608151006
+Extended,sale_month__10,0.007929744467969166
+Extended,sale_month__11,0.005228697296860846
+Extended,sale_month__12,-0.00011473460978909944
+Extended,sale_month__2,-0.010451858058391467
+Extended,sale_month__4,-0.010916737849762229
+Extended,sale_month__5,-0.010015430689260085
+Extended,sale_month__6,0.0177689243726417
+Extended,sale_month__7,0.011220835533068498
+Extended,sale_month__8,-0.007484480850666109
+Extended,sale_month__9,0.01780388582634279
+Extended,epc_score,0.0013306671796724928

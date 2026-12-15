@@ -1,0 +1,10 @@
+Model,Variable,VIF,Classification
+Baseline,total_floor_area_sqm,2.1497292697183794,Low
+Baseline,rooms_model,2.64231214538406,Low
+Baseline,habitable_rooms_missing,871.6196347706382,High
+Baseline,new_build,4.547064680950829,Low
+Extended,total_floor_area_sqm,2.1501718408445214,Low
+Extended,rooms_model,2.6471297046175035,Low
+Extended,habitable_rooms_missing,871.6924743894767,High
+Extended,new_build,4.548551727468511,Low
+Extended,epc_score,2.1015545805557467,Low

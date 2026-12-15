@@ -1,0 +1,5 @@
+property_type,Transactions,Mean_Price_GBP,Median_Price_GBP,Standard_Deviation,Mean_EPC_Score,Median_Floor_Area,Median_Price_Per_SQM,Transaction_Percentage
+Detached,983,464210.08,377000.0,288282.8,68.13,110.0,3484.85,3.98
+Flat,9327,258133.02,239950.0,130187.78,75.25,64.0,3893.72,37.76
+Semi-Detached,7046,318334.63,275000.0,170370.95,65.61,88.5,3169.01,28.52
+Terraced,7346,249732.37,222000.0,118247.73,65.53,83.0,2739.73,29.74

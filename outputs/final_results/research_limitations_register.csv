@@ -1,0 +1,19 @@
+Limitation,Evidence,Reporting_Requirement
+Observational research design,Regression estimates are conditional associations and do not establish causal effects.,Avoid causal claims about EPC improvements.
+Geographical scope,The study covers residential transactions in Manchester.,Avoid generalising directly to the entire UK.
+Data linkage,The analytical dataset does not contain original address-level linkage identifiers.,Linkage accuracy cannot be independently verified from the final dataset alone.
+Missing habitable rooms,"5,604 observations contain missing room information.",Use documented imputation and sensitivity models.
+Identical observations,Identical records may represent distinct transactions.,Retain primary observations and report duplicate-exclusion sensitivity.
+Multicollinearity,The missing-room indicator has severe collinearity with construction-age categories.,Report alternative specifications excluding the problematic indicator.
+Covariance rank deficiency,Sparse categorical groups affect the rank of the primary robust covariance matrix.,Interpret global joint tests cautiously and report pooled-category sensitivity models.
+Heteroskedasticity,The Breusch-Pagan tests reject constant variance.,Use HC1 robust inference and report postcode-clustered sensitivity results.
+Residual non-normality,The Jarque-Bera tests reject residual normality.,Interpret conventional inference with appropriate caution.
+Rare EPC rating categories,EPC A and G have relatively small sample sizes.,Report sample sizes and confidence intervals.
+Non-monotonic EPC rating results,Categorical EPC estimates do not demonstrate a consistently increasing price premium.,Distinguish continuous and categorical EPC findings.
+Unseen predictive categories,Previously unseen categories are assigned training-derived reference categories.,Report the fallback assumptions and their limitations.
+Repeated properties,Unique property identifiers are unavailable.,Repeated-sale dependence cannot be fully assessed.
+Temporal holdout,The 2025 observations were included in earlier descriptive and explanatory analyses.,"Describe 2025 as a model-fitting holdout, not a completely blind external dataset."
+Extreme GBP predictions,A small number of unusually large predictions dominate squared prediction errors.,Retain all primary test observations and report error concentration.
+Negative GBP R-squared,GBP-scale predictions perform worse than the test-sample mean under squared-error loss.,Report both log-scale and GBP-scale performance.
+Retransformation bias,Global Duan smearing may not fully correct conditional retransformation bias under heteroskedasticity.,Report the correction and its assumptions.
+Predictive hypothesis evaluation,Performance differences are evaluated descriptively.,Do not claim statistically significant out-of-sample improvements.

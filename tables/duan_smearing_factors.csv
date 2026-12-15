@@ -1,0 +1,3 @@
+Model,Training_Observations,Mean_Training_Residual,Training_Residual_SD,Smearing_Factor,Adjustment_Percentage,Estimated_From
+Baseline,20124,-1.5758061169237365e-15,0.23436180926437375,1.0248010946069033,2.4801094606903273,2021-2024 training residuals
+Extended,20124,-1.9546633796302497e-15,0.23411325540578387,1.0247458274836794,2.4745827483679372,2021-2024 training residuals

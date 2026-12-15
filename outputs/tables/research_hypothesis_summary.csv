@@ -1,0 +1,4 @@
+Hypothesis,Description,Test,P_Value,Decision,Status
+H1,Positive adjusted EPC-price association,HC1 robust coefficient test,2.0107738935292135e-09,Supported by current model,Subject to robustness checks
+H2 - Explanatory,EPC improves explanatory performance,Robust Wald test and model fit comparison,2.0107738934816212e-09,Explanatory component supported,Explanatory assessment completed
+H2 - Predictive,EPC improves out-of-sample prediction,Independent 2025 holdout evaluation,,Pending,Predictive analysis required

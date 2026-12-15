@@ -1,0 +1,3 @@
+Model,Parameters,Design_Matrix_Rank,Full_Rank_Design,Covariance_Matrix_Rank,Joint_Constraints,Constraint_Covariance_Rank,Covariance_Rank_Deficiency
+Baseline,147,147,True,142,146,142,True
+Extended,148,148,True,143,147,143,True

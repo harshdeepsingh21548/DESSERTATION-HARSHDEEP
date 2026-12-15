@@ -1,0 +1,43 @@
+Figure_Number,Filename,Suggested_Caption,Analysis_Section,Suggested_Location,Relative_Path
+1,01_missing_values.png,Missing values,Data cleaning and preprocessing,Chapter 3 or Appendix,outputs/figures/01_missing_values.png
+2,02_outlier_detection.png,Outlier detection,Data cleaning and preprocessing,Chapter 3 or Appendix,outputs/figures/02_outlier_detection.png
+3,03_sale_price_distribution.png,Sale price distribution,Descriptive and exploratory analysis,Chapter 4,outputs/figures/03_sale_price_distribution.png
+4,04_log_sale_price_distribution.png,Log sale price distribution,Descriptive and exploratory analysis,Chapter 4,outputs/figures/04_log_sale_price_distribution.png
+5,05_epc_score_distribution.png,Epc score distribution,Descriptive and exploratory analysis,Chapter 4,outputs/figures/05_epc_score_distribution.png
+6,06_epc_rating_distribution.png,Epc rating distribution,Descriptive and exploratory analysis,Chapter 4,outputs/figures/06_epc_rating_distribution.png
+7,07_sale_price_by_epc_rating.png,Sale price by epc rating,Descriptive and exploratory analysis,Chapter 4,outputs/figures/07_sale_price_by_epc_rating.png
+8,08_median_price_by_epc_rating.png,Median price by epc rating,Descriptive and exploratory analysis,Chapter 4,outputs/figures/08_median_price_by_epc_rating.png
+9,09_epc_score_vs_sale_price.png,Epc score vs sale price,Descriptive and exploratory analysis,Chapter 4,outputs/figures/09_epc_score_vs_sale_price.png
+10,10_floor_area_vs_sale_price.png,Floor area vs sale price,Descriptive and exploratory analysis,Chapter 4,outputs/figures/10_floor_area_vs_sale_price.png
+11,11_property_type_distribution.png,Property type distribution,Descriptive and exploratory analysis,Chapter 4,outputs/figures/11_property_type_distribution.png
+12,12_tenure_distribution.png,Tenure distribution,Descriptive and exploratory analysis,Chapter 4,outputs/figures/12_tenure_distribution.png
+13,13_epc_composition_by_property_type.png,Epc composition by property type,Descriptive and exploratory analysis,Chapter 4,outputs/figures/13_epc_composition_by_property_type.png
+14,14_annual_transactions.png,Annual transactions,Descriptive and exploratory analysis,Chapter 4,outputs/figures/14_annual_transactions.png
+15,15_annual_sale_price_trends.png,Annual sale price trends,Descriptive and exploratory analysis,Chapter 4,outputs/figures/15_annual_sale_price_trends.png
+16,16_monthly_sale_price_trends.png,Monthly sale price trends,Descriptive and exploratory analysis,Chapter 4,outputs/figures/16_monthly_sale_price_trends.png
+17,17_epc_score_by_property_type.png,Epc score by property type,Descriptive and exploratory analysis,Chapter 4,outputs/figures/17_epc_score_by_property_type.png
+18,18_pearson_correlation_heatmap.png,Pearson correlation heatmap,Pearson correlation analysis,Chapter 4,outputs/figures/18_pearson_correlation_heatmap.png
+19,19_predictor_correlation_heatmap.png,Predictor correlation heatmap,Pearson correlation analysis,Chapter 4,outputs/figures/19_predictor_correlation_heatmap.png
+20,20_correlations_with_log_sale_price.png,Correlations with log sale price,Pearson correlation analysis,Chapter 4,outputs/figures/20_correlations_with_log_sale_price.png
+21,21_epc_price_premium_estimates.png,Epc price premium estimates,Hedonic regression results,Chapter 4,outputs/figures/21_epc_price_premium_estimates.png
+22,22_baseline_extended_model_comparison.png,Baseline extended model comparison,Hedonic regression results,Chapter 4,outputs/figures/22_baseline_extended_model_comparison.png
+23,23_epc_hypothesis_test.png,Epc hypothesis test,Hypothesis testing,Chapter 4,outputs/figures/23_epc_hypothesis_test.png
+24,24_epc_economic_effect.png,Epc economic effect,Hypothesis testing,Chapter 4,outputs/figures/24_epc_economic_effect.png
+25,25_baseline_regression_diagnostics.png,Baseline regression diagnostics,Regression diagnostics,Chapter 4 or Appendix,outputs/figures/25_baseline_regression_diagnostics.png
+26,26_extended_regression_diagnostics.png,Extended regression diagnostics,Regression diagnostics,Chapter 4 or Appendix,outputs/figures/26_extended_regression_diagnostics.png
+27,27_main_predictor_vif.png,Main predictor vif,Regression diagnostics,Chapter 4 or Appendix,outputs/figures/27_main_predictor_vif.png
+28,28_epc_robustness_comparison.png,Epc robustness comparison,Robustness and sensitivity analysis,Chapter 4,outputs/figures/28_epc_robustness_comparison.png
+29,29_categorical_epc_premiums.png,Categorical epc premiums,Robustness and sensitivity analysis,Chapter 4,outputs/figures/29_categorical_epc_premiums.png
+30,30_chronological_train_test_split.png,Chronological train test split,Chronological predictive data preparation,Chapter 4,outputs/figures/30_chronological_train_test_split.png
+31,31_predictive_room_imputation.png,Predictive room imputation,Chronological predictive data preparation,Chapter 4,outputs/figures/31_predictive_room_imputation.png
+32,32_predictive_training_performance.png,Predictive training performance,Predictive model training,Chapter 4 or Appendix,outputs/figures/32_predictive_training_performance.png
+33,33_duan_smearing_adjustment.png,Duan smearing adjustment,Predictive model training,Chapter 4 or Appendix,outputs/figures/33_duan_smearing_adjustment.png
+34,34_actual_vs_predicted_log_prices.png,Actual vs predicted log prices,Independent predictive model evaluation,Chapter 4,outputs/figures/34_actual_vs_predicted_log_prices.png
+35,35_actual_vs_predicted_gbp_prices.png,Actual vs predicted gbp prices,Independent predictive model evaluation,Chapter 4,outputs/figures/35_actual_vs_predicted_gbp_prices.png
+36,36_predictive_error_comparison.png,Predictive error comparison,Independent predictive model evaluation,Chapter 4,outputs/figures/36_predictive_error_comparison.png
+37,37_out_of_sample_r_squared.png,Out of sample r squared,Independent predictive model evaluation,Chapter 4,outputs/figures/37_out_of_sample_r_squared.png
+38,38_test_residual_distributions.png,Test residual distributions,Independent predictive model evaluation,Chapter 4 or Appendix,outputs/figures/38_test_residual_distributions.png
+39,39_property_type_prediction_performance.png,Property type prediction performance,Independent predictive model evaluation,Chapter 4,outputs/figures/39_property_type_prediction_performance.png
+40,40_epc_rating_prediction_performance.png,Epc rating prediction performance,Independent predictive model evaluation,Chapter 4,outputs/figures/40_epc_rating_prediction_performance.png
+41,41_prediction_error_concentration.png,Prediction error concentration,Independent predictive model evaluation,Chapter 4 or Appendix,outputs/figures/41_prediction_error_concentration.png
+42,42_final_research_dashboard.png,Final research dashboard,Summary of principal research findings,Chapter 5 or Chapter 4,outputs/figures/42_final_research_dashboard.png

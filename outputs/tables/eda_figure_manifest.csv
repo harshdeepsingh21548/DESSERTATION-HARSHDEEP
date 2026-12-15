@@ -1,0 +1,16 @@
+Figure_Number,Filename
+3,03_sale_price_distribution.png
+4,04_log_sale_price_distribution.png
+5,05_epc_score_distribution.png
+6,06_epc_rating_distribution.png
+7,07_sale_price_by_epc_rating.png
+8,08_median_price_by_epc_rating.png
+9,09_epc_score_vs_sale_price.png
+10,10_floor_area_vs_sale_price.png
+11,11_property_type_distribution.png
+12,12_tenure_distribution.png
+13,13_epc_composition_by_property_type.png
+14,14_annual_transactions.png
+15,15_annual_sale_price_trends.png
+16,16_monthly_sale_price_trends.png
+17,17_epc_score_by_property_type.png

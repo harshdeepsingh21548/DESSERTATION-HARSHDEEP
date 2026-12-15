@@ -1,0 +1,13 @@
+Check,Affected_Records
+Non-positive or missing sale price,0
+Invalid sale year,0
+Invalid sale month,0
+Non-positive or missing floor area,0
+Invalid EPC rating,0
+EPC score-band mismatch,0
+Future numeric construction year,4
+Future EPC lodgement year,0
+Negative EPC age,0
+Incorrect log sale price,0
+Very small floor area (review only),2
+High room count (review only),6

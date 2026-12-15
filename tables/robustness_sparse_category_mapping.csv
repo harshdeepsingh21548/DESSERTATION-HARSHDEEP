@@ -1,0 +1,10 @@
+Variable,Category,Count,Replacement
+construction_age_band,Unknown,4,Other_sparse
+construction_age_band,1900,2,Other_sparse
+construction_age_band,2008,1,Other_sparse
+postcode_sector,M2 4,2,Other_sparse
+postcode_sector,M3 2,2,Other_sparse
+postcode_sector,SK4 3,1,Other_sparse
+postcode_sector,M24 4,1,Other_sparse
+postcode_sector,M4 2,1,Other_sparse
+postcode_sector,WA15 0,1,Other_sparse

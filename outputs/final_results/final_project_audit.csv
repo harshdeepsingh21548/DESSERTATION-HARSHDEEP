@@ -1,0 +1,20 @@
+Check,Status
+Dataset row accounting,PASS
+Explanatory sample consistency,PASS
+Explanatory design matrices full rank,PASS
+Continuous sensitivity models available,PASS
+Categorical EPC results available,PASS
+Train/test row accounting,PASS
+Chronological ordering,PASS
+No overlapping train/test row indices,PASS
+Extended model differs only by EPC score,PASS
+Prediction coverage,PASS
+Two models evaluated on both scales,PASS
+Predictive evaluation complete,PASS
+Final hypothesis decisions available,PASS
+All 42 numbered figures available,PASS
+Key dissertation tables available,PASS
+Baseline predictive model saved,PASS
+Extended predictive model saved,PASS
+Predictive preprocessing saved,PASS
+Software environment recorded,PASS

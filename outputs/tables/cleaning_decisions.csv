@@ -1,0 +1,6 @@
+Rule,Affected_or_excluded_records,Action
+Invalid construction year,4,Set to Unknown
+Floor area <= 15 sqm,2,Exclude from primary analysis; retain for sensitivity
+Room count > 15 and area per room < 3 sqm,2,Set rooms to missing; retain transaction
+Additional identical rows,82,Retain; identity cannot be verified
+IQR outliers,0,No exclusions based solely on IQR

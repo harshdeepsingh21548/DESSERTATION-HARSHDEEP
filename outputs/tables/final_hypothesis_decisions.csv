@@ -1,0 +1,5 @@
+Hypothesis,Component,Decision,Evidence
+H1,Adjusted EPC-price association,Supported by current model,HC1 p=2.010774e-09; continuous EPC sensitivity results retained
+H2,Explanatory performance,Explanatory component supported,Incremental R2=0.00043970
+H2,Predictive performance,Mixed predictive evidence,"2025 holdout MAE, RMSE and R2 on log and GBP scales"
+H2,Overall,"Partially supported: explanatory improvement, but no consistent predictive improvement",Combined explanatory and predictive evidence

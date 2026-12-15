@@ -1,0 +1,2 @@
+Hypothesis,Independent_Variable,Dependent_Variable,Coefficient,Robust_Standard_Error,T_Statistic,P_Value_Two_Sided,P_Value_One_Sided,CI_Lower_95,CI_Upper_95,Significance_Level,Covariance_Type,Decision
+H1,EPC Score,Log Sale Price,0.0012306054472708446,0.00020512853415029204,5.999191932845451,2.0107738935292135e-09,1.0053869467646067e-09,0.0008285410887937086,0.0016326698057479805,0.05,HC1,Supported by current model

@@ -1,0 +1,1 @@
+log_sale_price ~ total_floor_area_sqm + rooms_model + habitable_rooms_missing + new_build + C(property_type, Treatment(reference="Terraced")) + C(tenure, Treatment(reference="Freehold")) + C(construction_age_band) + C(postcode_sector) + C(sale_year) + C(sale_month) + epc_score

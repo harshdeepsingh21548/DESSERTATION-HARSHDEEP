@@ -1,0 +1,169 @@
+Variable,Category,Frequency,Percentage
+epc_rating,C,8678,35.13
+epc_rating,D,8629,34.93
+epc_rating,B,5073,20.54
+epc_rating,E,1961,7.94
+epc_rating,F,246,1.0
+epc_rating,G,58,0.23
+epc_rating,A,57,0.23
+property_type,Flat,9327,37.76
+property_type,Terraced,7346,29.74
+property_type,Semi-Detached,7046,28.52
+property_type,Detached,983,3.98
+tenure,Leasehold,13062,52.88
+tenure,Freehold,11640,47.12
+new_build,0,21157,85.65
+new_build,1,3545,14.35
+construction_age_band,England and Wales: 1900-1929,4663,18.88
+construction_age_band,England and Wales: 1930-1949,4037,16.34
+construction_age_band,England and Wales: 1950-1966,2430,9.84
+construction_age_band,England and Wales: 2003-2006,1830,7.41
+construction_age_band,England and Wales: 1996-2002,1602,6.49
+construction_age_band,2021,1328,5.38
+construction_age_band,England and Wales: before 1900,917,3.71
+construction_age_band,2023,913,3.7
+construction_age_band,England and Wales: 2007-2011,911,3.69
+construction_age_band,2020,837,3.39
+construction_age_band,England and Wales: 1967-1975,811,3.28
+construction_age_band,2019,603,2.44
+construction_age_band,England and Wales: 1991-1995,590,2.39
+construction_age_band,England and Wales: 1983-1990,572,2.32
+construction_age_band,England and Wales: 1976-1982,517,2.09
+construction_age_band,2022,435,1.76
+construction_age_band,2018,430,1.74
+construction_age_band,2016,233,0.94
+construction_age_band,2014,186,0.75
+construction_age_band,England and Wales: 2012 onwards,177,0.72
+construction_age_band,2013,153,0.62
+construction_age_band,2017,149,0.6
+construction_age_band,2024,125,0.51
+construction_age_band,2015,68,0.28
+construction_age_band,2012,45,0.18
+construction_age_band,England and Wales: 2007 onwards,39,0.16
+construction_age_band,2025,30,0.12
+construction_age_band,2010,23,0.09
+construction_age_band,2011,22,0.09
+construction_age_band,England and Wales: 2012-2021,7,0.03
+construction_age_band,2007,7,0.03
+construction_age_band,2009,5,0.02
+construction_age_band,Unknown,4,0.02
+construction_age_band,1900,2,0.01
+construction_age_band,2008,1,0.0
+postcode_sector,M15 4,2077,8.41
+postcode_sector,M20 2,1057,4.28
+postcode_sector,M21 9,703,2.85
+postcode_sector,M22 4,696,2.82
+postcode_sector,M19 2,688,2.79
+postcode_sector,M20 6,641,2.59
+postcode_sector,M18 7,585,2.37
+postcode_sector,M1 2,584,2.36
+postcode_sector,M4 4,556,2.25
+postcode_sector,M20 4,545,2.21
+postcode_sector,M19 3,523,2.12
+postcode_sector,M23 0,500,2.02
+postcode_sector,M14 7,496,2.01
+postcode_sector,M16 8,495,2.0
+postcode_sector,M23 9,491,1.99
+postcode_sector,M19 1,477,1.93
+postcode_sector,M20 1,456,1.85
+postcode_sector,M4 6,438,1.77
+postcode_sector,M1 5,418,1.69
+postcode_sector,M40 3,411,1.66
+postcode_sector,M23 1,409,1.66
+postcode_sector,M20 3,400,1.62
+postcode_sector,M18 8,388,1.57
+postcode_sector,M9 8,384,1.55
+postcode_sector,M14 6,379,1.53
+postcode_sector,M4 7,377,1.53
+postcode_sector,M21 8,364,1.47
+postcode_sector,M21 7,356,1.44
+postcode_sector,M22 5,338,1.37
+postcode_sector,M3 4,326,1.32
+postcode_sector,M21 0,311,1.26
+postcode_sector,M9 7,310,1.25
+postcode_sector,M40 7,299,1.21
+postcode_sector,M9 6,291,1.18
+postcode_sector,M11 4,280,1.13
+postcode_sector,M4 5,266,1.08
+postcode_sector,M40 1,266,1.08
+postcode_sector,M1 3,259,1.05
+postcode_sector,M20 5,256,1.04
+postcode_sector,M22 1,252,1.02
+postcode_sector,M8 4,251,1.02
+postcode_sector,M11 1,246,1.0
+postcode_sector,M9 4,239,0.97
+postcode_sector,M40 0,230,0.93
+postcode_sector,M13 9,230,0.93
+postcode_sector,M12 5,223,0.9
+postcode_sector,M8 0,200,0.81
+postcode_sector,M13 0,196,0.79
+postcode_sector,M40 5,188,0.76
+postcode_sector,M15 5,184,0.74
+postcode_sector,M40 9,181,0.73
+postcode_sector,M9 0,180,0.73
+postcode_sector,M22 9,176,0.71
+postcode_sector,M8 5,175,0.71
+postcode_sector,M23 2,174,0.7
+postcode_sector,M14 5,173,0.7
+postcode_sector,M22 0,148,0.6
+postcode_sector,M4 1,145,0.59
+postcode_sector,M16 0,143,0.58
+postcode_sector,M14 4,140,0.57
+postcode_sector,M11 3,123,0.5
+postcode_sector,M12 4,120,0.49
+postcode_sector,M22 8,114,0.46
+postcode_sector,M8 8,101,0.41
+postcode_sector,M40 2,98,0.4
+postcode_sector,M3 1,94,0.38
+postcode_sector,M33 3,93,0.38
+postcode_sector,M11 2,93,0.38
+postcode_sector,M16 7,90,0.36
+postcode_sector,M1 1,84,0.34
+postcode_sector,M9 5,73,0.3
+postcode_sector,M15 6,72,0.29
+postcode_sector,M1 7,63,0.26
+postcode_sector,M1 6,60,0.24
+postcode_sector,M3 3,44,0.18
+postcode_sector,M40 8,40,0.16
+postcode_sector,M8 9,32,0.13
+postcode_sector,M16 9,28,0.11
+postcode_sector,M7 4,27,0.11
+postcode_sector,M1 4,23,0.09
+postcode_sector,M12 6,22,0.09
+postcode_sector,WA15 7,16,0.06
+postcode_sector,M2 1,7,0.03
+postcode_sector,M2 6,7,0.03
+postcode_sector,M2 4,2,0.01
+postcode_sector,M3 2,2,0.01
+postcode_sector,SK4 3,1,0.0
+postcode_sector,M24 4,1,0.0
+postcode_sector,M4 2,1,0.0
+postcode_sector,WA15 0,1,0.0
+epc_built_form,Semi-Detached,9260,37.49
+epc_built_form,Mid-Terrace,8791,35.59
+epc_built_form,End-Terrace,3658,14.81
+epc_built_form,Detached,2143,8.68
+epc_built_form,Enclosed End-Terrace,361,1.46
+epc_built_form,Enclosed Mid-Terrace,246,1.0
+epc_built_form,Unknown,210,0.85
+epc_built_form,Not Recorded,33,0.13
+epc_efficiency_group,Medium Efficiency,17307,70.06
+epc_efficiency_group,High Efficiency,5130,20.77
+epc_efficiency_group,Low Efficiency,2265,9.17
+sale_year,2021,6008,24.32
+sale_year,2022,5363,21.71
+sale_year,2024,4578,18.53
+sale_year,2025,4578,18.53
+sale_year,2023,4175,16.9
+sale_month,3,2622,10.61
+sale_month,9,2335,9.45
+sale_month,6,2323,9.4
+sale_month,8,2096,8.49
+sale_month,10,2044,8.27
+sale_month,11,2029,8.21
+sale_month,12,1994,8.07
+sale_month,5,1991,8.06
+sale_month,7,1912,7.74
+sale_month,2,1858,7.52
+sale_month,1,1808,7.32
+sale_month,4,1690,6.84

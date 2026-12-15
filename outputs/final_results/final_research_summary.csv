@@ -1,0 +1,24 @@
+Metric,Value,Unit
+Original observations,24704.0,Count
+Final observations,24702.0,Count
+Removed observations,2.0,Count
+Data retention,99.99190414507773,Percent
+Mean sale price,281007.4066067525,GBP
+Median sale price,248250.0,GBP
+Mean EPC score,69.32576309610558,Score
+EPC-price Pearson correlation,0.029914470793319242,Pearson r
+EPC-log-price Pearson correlation,0.07486755215875705,Pearson r
+Baseline explanatory R2,0.7563204309736412,R2
+Extended explanatory R2,0.7567601263222383,R2
+Incremental explanatory R2,0.00043969534859711334,R2
+EPC coefficient,0.0012306054472708446,Coefficient
+EPC coefficient p-value,2.0107738935292135e-09,P-value
+10-point EPC price difference,1.2382085521697328,Percent
+10-point difference lower 95% CI,0.831982989760439,Percent
+10-point difference upper 95% CI,1.6460706906202964,Percent
+Minimum sensitivity estimate,1.0585289606801591,Percent
+Maximum sensitivity estimate,1.5777955065877018,Percent
+Positive significant sensitivity models,11.0,Count
+Continuous EPC specifications,11.0,Count
+Training observations,20124.0,Count
+Testing observations,4578.0,Count

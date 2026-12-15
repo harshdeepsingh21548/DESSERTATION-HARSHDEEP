@@ -1,0 +1,2 @@
+Model,Observations,R_Squared,Adjusted_R_Squared,AIC,BIC,F_Statistic,F_P_Value,Log_Likelihood,In_Sample_RMSE_Log,In_Sample_MAE_Log,Degrees_of_Freedom_Model,Degrees_of_Freedom_Residual,Estimated_Parameters,Covariance_Type,EPC_Included
+Baseline Hedonic OLS,24702,0.7563204309736412,0.7548715522492329,-1284.0553689841981,-91.20336380749814,430.88772670140963,0.0,789.0276844920991,0.23436386622618993,0.16365561438245152,146.0,24555.0,147,HC1,False

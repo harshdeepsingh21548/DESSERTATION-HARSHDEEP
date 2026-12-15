@@ -1,0 +1,6 @@
+Model,Number_of_Features,Predictors
+Baseline Hedonic OLS,10,"total_floor_area_sqm, habitable_rooms, habitable_rooms_missing, new_build, property_type, tenure, construction_age_band, postcode_sector, sale_year, sale_month"
+Extended Hedonic OLS,11,"total_floor_area_sqm, habitable_rooms, habitable_rooms_missing, new_build, property_type, tenure, construction_age_band, postcode_sector, sale_year, sale_month, epc_score"
+Categorical EPC OLS,11,"total_floor_area_sqm, habitable_rooms, habitable_rooms_missing, new_build, property_type, tenure, construction_age_band, postcode_sector, sale_year, sale_month, epc_rating"
+Predictive Baseline,10,"total_floor_area_sqm, habitable_rooms, habitable_rooms_missing, new_build, property_type, tenure, construction_age_band, postcode_sector, time_trend, sale_month"
+Predictive Extended,11,"total_floor_area_sqm, habitable_rooms, habitable_rooms_missing, new_build, property_type, tenure, construction_age_band, postcode_sector, time_trend, sale_month, epc_score"

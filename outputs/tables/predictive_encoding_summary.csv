@@ -1,0 +1,6 @@
+Variable,Original_Training_Categories,Pooled_Training_Categories,Encoded_Categories,Dummy_Features,Unseen_Test_Categories,Unseen_Test_Records,Reference_Category
+property_type,4,0,4,3,0,0,Flat
+tenure,2,0,2,1,0,0,Leasehold
+construction_age_band,33,3,31,30,2,37,England and Wales: 1900-1929
+postcode_sector,89,5,85,84,1,1,M15 4
+sale_month,12,0,12,11,0,0,3

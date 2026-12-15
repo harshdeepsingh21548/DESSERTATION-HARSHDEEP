@@ -1,0 +1,12 @@
+Variable,Original_Category,Dataset,Observations,Mapped_Category,Reason
+construction_age_band,2025,Testing,30,England and Wales: 1900-1929,Unseen training category
+construction_age_band,England and Wales: 2012-2021,Testing,7,England and Wales: 1900-1929,Unseen training category
+construction_age_band,Unknown,Training,3,__OTHER_SPARSE__,Sparse training category
+construction_age_band,1900,Training,2,__OTHER_SPARSE__,Sparse training category
+construction_age_band,2008,Training,1,__OTHER_SPARSE__,Sparse training category
+postcode_sector,WA15 0,Testing,1,M15 4,Unseen training category
+postcode_sector,M2 4,Training,2,__OTHER_SPARSE__,Sparse training category
+postcode_sector,M3 2,Training,2,__OTHER_SPARSE__,Sparse training category
+postcode_sector,SK4 3,Training,1,__OTHER_SPARSE__,Sparse training category
+postcode_sector,M24 4,Training,1,__OTHER_SPARSE__,Sparse training category
+postcode_sector,M4 2,Training,1,__OTHER_SPARSE__,Sparse training category

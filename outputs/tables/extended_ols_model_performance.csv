@@ -1,0 +1,2 @@
+Model,Observations,R_Squared,Adjusted_R_Squared,AIC,BIC,Log_Likelihood,In_Sample_RMSE_Log,In_Sample_MAE_Log,Degrees_of_Freedom_Model,Degrees_of_Freedom_Residual,Estimated_Parameters,Covariance_Type,EPC_Included
+Extended Hedonic OLS,24702,0.7567601263222383,0.755303896729071,-1326.6679126648305,-125.70126799713262,811.3339563324153,0.23415232770960515,0.163304303053235,147.0,24554.0,148,HC1,True

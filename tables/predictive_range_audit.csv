@@ -1,0 +1,3 @@
+Model,Minimum_Prediction_GBP,Median_Prediction_GBP,Maximum_Prediction_GBP,Below_Training_Minimum,Above_Training_Maximum
+Baseline,96222.60646026595,265402.0022854913,12625845.125931447,0,4
+Extended,93697.86946331518,266153.2159220071,12973095.43675342,0,4

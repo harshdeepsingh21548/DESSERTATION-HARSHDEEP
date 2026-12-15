@@ -1,0 +1,9 @@
+Figure_Number,Filename
+34,34_actual_vs_predicted_log_prices.png
+35,35_actual_vs_predicted_gbp_prices.png
+36,36_predictive_error_comparison.png
+37,37_out_of_sample_r_squared.png
+38,38_test_residual_distributions.png
+39,39_property_type_prediction_performance.png
+40,40_epc_rating_prediction_performance.png
+41,41_prediction_error_concentration.png

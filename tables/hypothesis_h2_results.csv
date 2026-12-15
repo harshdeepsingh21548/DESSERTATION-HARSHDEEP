@@ -1,0 +1,2 @@
+Hypothesis,Baseline_R_Squared,Extended_R_Squared,Incremental_R_Squared,R_Squared_Improvement_Percentage_Points,Incremental_Adjusted_R_Squared,Partial_R_Squared,AIC_Change,BIC_Change,In_Sample_RMSE_Reduction_Percentage,Robust_Wald_P_Value,Explanatory_Decision,Predictive_Decision,Overall_Decision
+H2,0.7563204309736412,0.7567601263222383,0.00043969534859711334,0.043969534859711334,0.0004323444798380871,0.001804399730161993,-42.61254368063237,-34.49790418963448,0.09026072149732561,2.0107738934816212e-09,Explanatory component supported,Pending 2025 holdout evaluation,Pending

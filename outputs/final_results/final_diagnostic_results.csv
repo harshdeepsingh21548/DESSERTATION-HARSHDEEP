@@ -1,0 +1,5 @@
+Model,Test,Statistic,P_Value,Decision
+Baseline,Koenker-Breusch-Pagan,2503.076507501043,0.0,Heteroskedasticity detected
+Baseline,Jarque-Bera,193383.93840969584,0.0,Reject residual normality
+Extended,Koenker-Breusch-Pagan,2535.940403145858,0.0,Heteroskedasticity detected
+Extended,Jarque-Bera,198708.5802729367,0.0,Reject residual normality

@@ -1,0 +1,5 @@
+original_row_index,sale_price_gbp,log_sale_price,sale_year,sale_month,postcode_sector,ppd_property_type,ppd_tenure,ppd_new_build,epc_rating,epc_score,total_floor_area_sqm,construction_age_band,habitable_rooms,epc_built_form,epc_property_type,epc_lodgement_year,epc_age_at_sale_days
+1737,135252,11.81489498,2021,10,M8 0,S,L,N,B,83,77,2108,,Semi-Detached,House,2019,948
+8978,253000,12.44114477,2022,10,M8 0,S,L,N,B,83,73,2108,,Semi-Detached,House,2020,843
+16925,140716,11.85449895,2024,9,M8 0,S,L,N,B,83,77,2108,,Semi-Detached,House,2019,2011
+21705,260000,12.46843691,2025,8,M8 0,S,L,N,B,84,81,2108,,Semi-Detached,House,2020,1926

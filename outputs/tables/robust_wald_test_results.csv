@@ -1,0 +1,2 @@
+Test,Null_Hypothesis,F_Statistic,Numerator_DF,Denominator_DF,P_Value,Significance_Level,Decision
+HC1 Robust Wald F-Test,EPC coefficient equals zero,35.99030384711793,1,24554.0,2.0107738934816212e-09,0.05,Reject H0

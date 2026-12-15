@@ -1,0 +1,13 @@
+sale_price_gbp,log_sale_price,sale_year,sale_month,postcode_sector,ppd_property_type,ppd_tenure,ppd_new_build,epc_rating,epc_score,total_floor_area_sqm,construction_age_band,habitable_rooms,epc_built_form,epc_property_type,epc_lodgement_year,epc_age_at_sale_days
+135252,11.81489498,2021,10,M8 0,S,L,N,B,83,77,2108,,Semi-Detached,House,2019,948
+1650000,14.31628585,2021,12,M20 6,D,F,N,D,60,444,England and Wales: 1900-1929,16.0,Detached,House,2021,136
+246500,12.41511727,2022,8,M23 9,T,F,N,D,65,74,England and Wales: 1967-1975,41.0,Semi-Detached,House,2022,125
+190000,12.15477935,2022,7,M13 0,S,F,N,D,65,60,England and Wales: 1983-1990,30.0,Semi-Detached,House,2022,160
+253000,12.44114477,2022,10,M8 0,S,L,N,B,83,73,2108,,Semi-Detached,House,2020,843
+180000,12.10071213,2022,7,M20 3,F,L,N,D,65,4,England and Wales: 1900-1929,2.0,Mid-Terrace,Flat,2022,95
+1030000,13.84506936,2023,7,M20 2,D,F,N,E,44,389,England and Wales: 1900-1929,16.0,Detached,House,2016,2736
+1300000,14.07787482,2024,9,M21 7,D,F,N,D,60,522,England and Wales: 1900-1929,18.0,Detached,House,2024,119
+140716,11.85449895,2024,9,M8 0,S,L,N,B,83,77,2108,,Semi-Detached,House,2019,2011
+295000,12.59473064,2024,5,M15 4,F,L,N,D,55,8,England and Wales: 1996-2002,3.0,End-Terrace,Flat,2021,918
+260000,12.46843691,2025,8,M8 0,S,L,N,B,84,81,2108,,Semi-Detached,House,2020,1926
+325000,12.69158046,2025,11,M11 2,D,F,N,C,77,117,England and Wales: 2003-2006,16.0,Detached,House,2025,207

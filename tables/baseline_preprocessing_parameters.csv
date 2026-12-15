@@ -1,0 +1,7 @@
+Parameter,Value
+Room_Imputation_Method,Median
+Room_Imputation_Median,4.0
+Imputed_Room_Count,5604
+Missing_Room_Indicator,Included
+Explanatory_Study_Period,2021-2025
+Robust_Covariance_Type,HC1

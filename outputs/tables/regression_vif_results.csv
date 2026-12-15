@@ -1,0 +1,294 @@
+Model,Variable,VIF,Classification
+Baseline,"C(property_type, Treatment(reference=""Terraced""))[T.Detached]",1.2966204719163332,Low
+Baseline,"C(property_type, Treatment(reference=""Terraced""))[T.Flat]",4.8591995053624135,Low
+Baseline,"C(property_type, Treatment(reference=""Terraced""))[T.Semi-Detached]",1.7976342284468192,Low
+Baseline,"C(tenure, Treatment(reference=""Freehold""))[T.Leasehold]",2.7314622200317125,Low
+Baseline,C(construction_age_band)[T.2007],4.530815607528724,Low
+Baseline,C(construction_age_band)[T.2008],1.5047973337940685,Low
+Baseline,C(construction_age_band)[T.2009],3.5288572392834325,Low
+Baseline,C(construction_age_band)[T.2010],12.56953665953849,High
+Baseline,C(construction_age_band)[T.2011],12.06205344390903,High
+Baseline,C(construction_age_band)[T.2012],23.616981054584055,High
+Baseline,C(construction_age_band)[T.2013],77.58677731652416,High
+Baseline,C(construction_age_band)[T.2014],93.88788114234681,High
+Baseline,C(construction_age_band)[T.2015],35.1572878573554,High
+Baseline,C(construction_age_band)[T.2016],117.0701412936794,High
+Baseline,C(construction_age_band)[T.2017],75.50576664615886,High
+Baseline,C(construction_age_band)[T.2018],213.7965977128844,High
+Baseline,C(construction_age_band)[T.2019],297.2392158817369,High
+Baseline,C(construction_age_band)[T.2020],408.5078050351776,High
+Baseline,C(construction_age_band)[T.2021],634.7782460874588,High
+Baseline,C(construction_age_band)[T.2022],216.68019127451822,High
+Baseline,C(construction_age_band)[T.2023],444.7687387552454,High
+Baseline,C(construction_age_band)[T.2024],63.872118371767655,High
+Baseline,C(construction_age_band)[T.2025],16.19086754246405,High
+Baseline,C(construction_age_band)[T.England and Wales: 1900-1929],2666.1973030360227,High
+Baseline,C(construction_age_band)[T.England and Wales: 1930-1949],2380.364026992766,High
+Baseline,C(construction_age_band)[T.England and Wales: 1950-1966],1544.6909477633378,High
+Baseline,C(construction_age_band)[T.England and Wales: 1967-1975],553.1552553578434,High
+Baseline,C(construction_age_band)[T.England and Wales: 1976-1982],357.1423469219752,High
+Baseline,C(construction_age_band)[T.England and Wales: 1983-1990],394.2163395115536,High
+Baseline,C(construction_age_band)[T.England and Wales: 1991-1995],406.6293165942539,High
+Baseline,C(construction_age_band)[T.England and Wales: 1996-2002],1056.0731714890258,High
+Baseline,C(construction_age_band)[T.England and Wales: 2003-2006],1194.0545007079959,High
+Baseline,C(construction_age_band)[T.England and Wales: 2007 onwards],28.425162568484556,High
+Baseline,C(construction_age_band)[T.England and Wales: 2007-2011],618.8867151711672,High
+Baseline,C(construction_age_band)[T.England and Wales: 2012 onwards],124.39296273554703,High
+Baseline,C(construction_age_band)[T.England and Wales: 2012-2021],5.9364621049811985,Moderate
+Baseline,C(construction_age_band)[T.England and Wales: before 1900],622.6972270042052,High
+Baseline,C(construction_age_band)[T.Unknown],3.034461149675521,Low
+Baseline,C(postcode_sector)[T.M1 2],8.211942768296302,Moderate
+Baseline,C(postcode_sector)[T.M1 3],4.149308654840162,Low
+Baseline,C(postcode_sector)[T.M1 4],1.2764221841582968,Low
+Baseline,C(postcode_sector)[T.M1 5],6.177049748155892,Moderate
+Baseline,C(postcode_sector)[T.M1 6],1.725793215089379,Low
+Baseline,C(postcode_sector)[T.M1 7],1.758326390090766,Low
+Baseline,C(postcode_sector)[T.M11 1],4.05060493759613,Low
+Baseline,C(postcode_sector)[T.M11 2],2.148960016122228,Low
+Baseline,C(postcode_sector)[T.M11 3],2.5604858971819793,Low
+Baseline,C(postcode_sector)[T.M11 4],4.395214321083649,Low
+Baseline,C(postcode_sector)[T.M12 4],2.4961181581247063,Low
+Baseline,C(postcode_sector)[T.M12 5],3.730958399862418,Low
+Baseline,C(postcode_sector)[T.M12 6],1.2730458948943102,Low
+Baseline,C(postcode_sector)[T.M13 0],3.4015271165864256,Low
+Baseline,C(postcode_sector)[T.M13 9],3.903387444570067,Low
+Baseline,C(postcode_sector)[T.M14 4],2.738472198008552,Low
+Baseline,C(postcode_sector)[T.M14 5],3.0917852220396225,Low
+Baseline,C(postcode_sector)[T.M14 6],5.576135065727759,Moderate
+Baseline,C(postcode_sector)[T.M14 7],7.025283694770533,Moderate
+Baseline,C(postcode_sector)[T.M15 4],24.690861293164417,High
+Baseline,C(postcode_sector)[T.M15 5],3.195007673815041,Low
+Baseline,C(postcode_sector)[T.M15 6],1.8939160442801855,Low
+Baseline,C(postcode_sector)[T.M16 0],2.7465865575331105,Low
+Baseline,C(postcode_sector)[T.M16 7],2.0934856080042312,Low
+Baseline,C(postcode_sector)[T.M16 8],6.866048614202289,Moderate
+Baseline,C(postcode_sector)[T.M16 9],1.345561637718869,Low
+Baseline,C(postcode_sector)[T.M18 7],8.113018607237207,Moderate
+Baseline,C(postcode_sector)[T.M18 8],5.7620011457957725,Moderate
+Baseline,C(postcode_sector)[T.M19 1],6.805999647136976,Moderate
+Baseline,C(postcode_sector)[T.M19 2],9.260758285284943,Moderate
+Baseline,C(postcode_sector)[T.M19 3],7.406982773563048,Moderate
+Baseline,C(postcode_sector)[T.M2 1],1.1135630889085983,Low
+Baseline,C(postcode_sector)[T.M2 4],1.025056053268648,Low
+Baseline,C(postcode_sector)[T.M2 6],1.0929681824240405,Low
+Baseline,C(postcode_sector)[T.M20 1],6.487361797202311,Moderate
+Baseline,C(postcode_sector)[T.M20 2],13.24094127101412,High
+Baseline,C(postcode_sector)[T.M20 3],5.7804707586676844,Moderate
+Baseline,C(postcode_sector)[T.M20 4],7.523908566075045,Moderate
+Baseline,C(postcode_sector)[T.M20 5],4.1708570666709655,Low
+Baseline,C(postcode_sector)[T.M20 6],8.617172463073686,Moderate
+Baseline,C(postcode_sector)[T.M21 0],4.768679016272167,Low
+Baseline,C(postcode_sector)[T.M21 7],5.298035273457355,Moderate
+Baseline,C(postcode_sector)[T.M21 8],5.428633912685793,Moderate
+Baseline,C(postcode_sector)[T.M21 9],9.408597607585069,Moderate
+Baseline,C(postcode_sector)[T.M22 0],2.836475592447159,Low
+Baseline,C(postcode_sector)[T.M22 1],4.093790844873726,Low
+Baseline,C(postcode_sector)[T.M22 4],9.264239997133306,Moderate
+Baseline,C(postcode_sector)[T.M22 5],5.129391958335547,Moderate
+Baseline,C(postcode_sector)[T.M22 8],2.396535104077757,Low
+Baseline,C(postcode_sector)[T.M22 9],3.1690227324861144,Low
+Baseline,C(postcode_sector)[T.M23 0],7.171200283615918,Moderate
+Baseline,C(postcode_sector)[T.M23 1],5.936653023408262,Moderate
+Baseline,C(postcode_sector)[T.M23 2],3.157491619796991,Low
+Baseline,C(postcode_sector)[T.M23 9],6.9507843623369805,Moderate
+Baseline,C(postcode_sector)[T.M24 4],1.0157515717227528,Low
+Baseline,C(postcode_sector)[T.M3 1],2.2289368533258127,Low
+Baseline,C(postcode_sector)[T.M3 2],1.0256578128338747,Low
+Baseline,C(postcode_sector)[T.M3 3],1.5378198989392113,Low
+Baseline,C(postcode_sector)[T.M3 4],4.911261100380345,Low
+Baseline,C(postcode_sector)[T.M33 3],2.1327811037575546,Low
+Baseline,C(postcode_sector)[T.M4 1],2.733611888354199,Low
+Baseline,C(postcode_sector)[T.M4 2],1.0130972913202483,Low
+Baseline,C(postcode_sector)[T.M4 4],7.858614082447527,Moderate
+Baseline,C(postcode_sector)[T.M4 5],4.386061598860339,Low
+Baseline,C(postcode_sector)[T.M4 6],6.412285495055901,Moderate
+Baseline,C(postcode_sector)[T.M4 7],5.5643992197346535,Moderate
+Baseline,C(postcode_sector)[T.M40 0],3.844637849640561,Low
+Baseline,C(postcode_sector)[T.M40 1],4.270430575761972,Low
+Baseline,C(postcode_sector)[T.M40 2],2.2269029313605677,Low
+Baseline,C(postcode_sector)[T.M40 3],6.038833868912129,Moderate
+Baseline,C(postcode_sector)[T.M40 5],3.3331636766634274,Low
+Baseline,C(postcode_sector)[T.M40 7],4.74760906359831,Low
+Baseline,C(postcode_sector)[T.M40 8],1.4931841822634218,Low
+Baseline,C(postcode_sector)[T.M40 9],3.237556556368488,Low
+Baseline,C(postcode_sector)[T.M7 4],1.3381142239349297,Low
+Baseline,C(postcode_sector)[T.M8 0],3.455278549690776,Low
+Baseline,C(postcode_sector)[T.M8 4],4.071023719527555,Low
+Baseline,C(postcode_sector)[T.M8 5],3.1480728231472885,Low
+Baseline,C(postcode_sector)[T.M8 8],2.2295703370085826,Low
+Baseline,C(postcode_sector)[T.M8 9],1.4014426989681639,Low
+Baseline,C(postcode_sector)[T.M9 0],3.2337295149255123,Low
+Baseline,C(postcode_sector)[T.M9 4],3.934439124593081,Low
+Baseline,C(postcode_sector)[T.M9 5],1.9003986156243426,Low
+Baseline,C(postcode_sector)[T.M9 6],4.573452535326678,Low
+Baseline,C(postcode_sector)[T.M9 7],4.869447873698258,Low
+Baseline,C(postcode_sector)[T.M9 8],5.65331120253385,Moderate
+Baseline,C(postcode_sector)[T.SK4 3],1.0292056302980106,Low
+Baseline,C(postcode_sector)[T.WA15 0],1.0153099670568713,Low
+Baseline,C(postcode_sector)[T.WA15 7],1.2054554576317287,Low
+Baseline,C(sale_year)[T.2022],1.5459581438904955,Low
+Baseline,C(sale_year)[T.2023],1.5500197473669077,Low
+Baseline,C(sale_year)[T.2024],1.5956088615722868,Low
+Baseline,C(sale_year)[T.2025],1.5782864900058007,Low
+Baseline,C(sale_month)[T.2],1.8983503916395685,Low
+Baseline,C(sale_month)[T.3],2.2201242878522987,Low
+Baseline,C(sale_month)[T.4],1.822016368691698,Low
+Baseline,C(sale_month)[T.5],1.9994138791031553,Low
+Baseline,C(sale_month)[T.6],2.1243205145090744,Low
+Baseline,C(sale_month)[T.7],1.9290026676098957,Low
+Baseline,C(sale_month)[T.8],2.0250486618752412,Low
+Baseline,C(sale_month)[T.9],2.1084520541870226,Low
+Baseline,C(sale_month)[T.10],1.9856129711798614,Low
+Baseline,C(sale_month)[T.11],1.9882764262726487,Low
+Baseline,C(sale_month)[T.12],1.9681852460380804,Low
+Baseline,total_floor_area_sqm,2.1497292697183794,Low
+Baseline,rooms_model,2.64231214538406,Low
+Baseline,habitable_rooms_missing,871.6196347706382,High
+Baseline,new_build,4.547064680950829,Low
+Extended,"C(property_type, Treatment(reference=""Terraced""))[T.Detached]",1.298073047281707,Low
+Extended,"C(property_type, Treatment(reference=""Terraced""))[T.Flat]",4.862034857391328,Low
+Extended,"C(property_type, Treatment(reference=""Terraced""))[T.Semi-Detached]",1.8002906148590436,Low
+Extended,"C(tenure, Treatment(reference=""Freehold""))[T.Leasehold]",2.73202458179066,Low
+Extended,C(construction_age_band)[T.2007],4.530839850577657,Low
+Extended,C(construction_age_band)[T.2008],1.5049467712312568,Low
+Extended,C(construction_age_band)[T.2009],3.5288716350199554,Low
+Extended,C(construction_age_band)[T.2010],12.569961247327823,High
+Extended,C(construction_age_band)[T.2011],12.062096458954484,High
+Extended,C(construction_age_band)[T.2012],23.61725015775029,High
+Extended,C(construction_age_band)[T.2013],77.5883447821075,High
+Extended,C(construction_age_band)[T.2014],93.88923192569827,High
+Extended,C(construction_age_band)[T.2015],35.15821649169853,High
+Extended,C(construction_age_band)[T.2016],117.07344927175184,High
+Extended,C(construction_age_band)[T.2017],75.50613518366418,High
+Extended,C(construction_age_band)[T.2018],213.8033032176323,High
+Extended,C(construction_age_band)[T.2019],297.26030669840543,High
+Extended,C(construction_age_band)[T.2020],408.51434194906125,High
+Extended,C(construction_age_band)[T.2021],634.7879479628413,High
+Extended,C(construction_age_band)[T.2022],216.68173255580643,High
+Extended,C(construction_age_band)[T.2023],444.7844202282514,High
+Extended,C(construction_age_band)[T.2024],63.87654107232232,High
+Extended,C(construction_age_band)[T.2025],16.19317208538042,High
+Extended,C(construction_age_band)[T.England and Wales: 1900-1929],2666.524139611206,High
+Extended,C(construction_age_band)[T.England and Wales: 1930-1949],2380.5504552685634,High
+Extended,C(construction_age_band)[T.England and Wales: 1950-1966],1544.7912426383198,High
+Extended,C(construction_age_band)[T.England and Wales: 1967-1975],553.1963978952815,High
+Extended,C(construction_age_band)[T.England and Wales: 1976-1982],357.15006987614714,High
+Extended,C(construction_age_band)[T.England and Wales: 1983-1990],394.22381283931014,High
+Extended,C(construction_age_band)[T.England and Wales: 1991-1995],406.6333527981377,High
+Extended,C(construction_age_band)[T.England and Wales: 1996-2002],1056.0746747108892,High
+Extended,C(construction_age_band)[T.England and Wales: 2003-2006],1194.0577510537125,High
+Extended,C(construction_age_band)[T.England and Wales: 2007 onwards],28.425572916356508,High
+Extended,C(construction_age_band)[T.England and Wales: 2007-2011],618.8928506686862,High
+Extended,C(construction_age_band)[T.England and Wales: 2012 onwards],124.3951555055433,High
+Extended,C(construction_age_band)[T.England and Wales: 2012-2021],5.936462974913065,Moderate
+Extended,C(construction_age_band)[T.England and Wales: before 1900],622.7937540590019,High
+Extended,C(construction_age_band)[T.Unknown],3.0345532975741754,Low
+Extended,C(postcode_sector)[T.M1 2],8.215283357066966,Moderate
+Extended,C(postcode_sector)[T.M1 3],4.155138853006539,Low
+Extended,C(postcode_sector)[T.M1 4],1.2764842280539537,Low
+Extended,C(postcode_sector)[T.M1 5],6.182464022637512,Moderate
+Extended,C(postcode_sector)[T.M1 6],1.7258164333835517,Low
+Extended,C(postcode_sector)[T.M1 7],1.7615081959018686,Low
+Extended,C(postcode_sector)[T.M11 1],4.0540861728665245,Low
+Extended,C(postcode_sector)[T.M11 2],2.150920537061757,Low
+Extended,C(postcode_sector)[T.M11 3],2.562587143459009,Low
+Extended,C(postcode_sector)[T.M11 4],4.397915092786618,Low
+Extended,C(postcode_sector)[T.M12 4],2.497310240300245,Low
+Extended,C(postcode_sector)[T.M12 5],3.733203728323423,Low
+Extended,C(postcode_sector)[T.M12 6],1.2742304475974426,Low
+Extended,C(postcode_sector)[T.M13 0],3.402396928381664,Low
+Extended,C(postcode_sector)[T.M13 9],3.912719435497243,Low
+Extended,C(postcode_sector)[T.M14 4],2.740903658055485,Low
+Extended,C(postcode_sector)[T.M14 5],3.0943203556123575,Low
+Extended,C(postcode_sector)[T.M14 6],5.578373675135849,Moderate
+Extended,C(postcode_sector)[T.M14 7],7.032402328454062,Moderate
+Extended,C(postcode_sector)[T.M15 4],24.71414204446314,High
+Extended,C(postcode_sector)[T.M15 5],3.196711336093717,Low
+Extended,C(postcode_sector)[T.M15 6],1.895147589371287,Low
+Extended,C(postcode_sector)[T.M16 0],2.7484981295634423,Low
+Extended,C(postcode_sector)[T.M16 7],2.0942948626867186,Low
+Extended,C(postcode_sector)[T.M16 8],6.871543720642594,Moderate
+Extended,C(postcode_sector)[T.M16 9],1.3456709571837524,Low
+Extended,C(postcode_sector)[T.M18 7],8.121879432587159,Moderate
+Extended,C(postcode_sector)[T.M18 8],5.765751810626295,Moderate
+Extended,C(postcode_sector)[T.M19 1],6.817747201038396,Moderate
+Extended,C(postcode_sector)[T.M19 2],9.265709988167355,Moderate
+Extended,C(postcode_sector)[T.M19 3],7.41229708725403,Moderate
+Extended,C(postcode_sector)[T.M2 1],1.114643410445036,Low
+Extended,C(postcode_sector)[T.M2 4],1.0251822175460812,Low
+Extended,C(postcode_sector)[T.M2 6],1.094989895624121,Low
+Extended,C(postcode_sector)[T.M20 1],6.493442361499022,Moderate
+Extended,C(postcode_sector)[T.M20 2],13.259315810405958,High
+Extended,C(postcode_sector)[T.M20 3],5.789864822485706,Moderate
+Extended,C(postcode_sector)[T.M20 4],7.533799553640435,Moderate
+Extended,C(postcode_sector)[T.M20 5],4.175811819639402,Low
+Extended,C(postcode_sector)[T.M20 6],8.629076420341718,Moderate
+Extended,C(postcode_sector)[T.M21 0],4.770068884720358,Low
+Extended,C(postcode_sector)[T.M21 7],5.30764170248185,Moderate
+Extended,C(postcode_sector)[T.M21 8],5.432172990192325,Moderate
+Extended,C(postcode_sector)[T.M21 9],9.415031780072361,Moderate
+Extended,C(postcode_sector)[T.M22 0],2.8403255244146592,Low
+Extended,C(postcode_sector)[T.M22 1],4.100540575658612,Low
+Extended,C(postcode_sector)[T.M22 4],9.273123498478931,Moderate
+Extended,C(postcode_sector)[T.M22 5],5.135611077812037,Moderate
+Extended,C(postcode_sector)[T.M22 8],2.3994926187057644,Low
+Extended,C(postcode_sector)[T.M22 9],3.1721633203064186,Low
+Extended,C(postcode_sector)[T.M23 0],7.180680925377422,Moderate
+Extended,C(postcode_sector)[T.M23 1],5.943456806038488,Moderate
+Extended,C(postcode_sector)[T.M23 2],3.16009709646123,Low
+Extended,C(postcode_sector)[T.M23 9],6.9574734497336665,Moderate
+Extended,C(postcode_sector)[T.M24 4],1.0157593203091617,Low
+Extended,C(postcode_sector)[T.M3 1],2.2290402407652063,Low
+Extended,C(postcode_sector)[T.M3 2],1.0257794670042486,Low
+Extended,C(postcode_sector)[T.M3 3],1.5385003333451304,Low
+Extended,C(postcode_sector)[T.M3 4],4.914257450205058,Low
+Extended,C(postcode_sector)[T.M33 3],2.1339660790212682,Low
+Extended,C(postcode_sector)[T.M4 1],2.7355204159724518,Low
+Extended,C(postcode_sector)[T.M4 2],1.0131089442504506,Low
+Extended,C(postcode_sector)[T.M4 4],7.860790661695028,Moderate
+Extended,C(postcode_sector)[T.M4 5],4.3866422716749405,Low
+Extended,C(postcode_sector)[T.M4 6],6.41230757799382,Moderate
+Extended,C(postcode_sector)[T.M4 7],5.565399456294394,Moderate
+Extended,C(postcode_sector)[T.M40 0],3.8483694817064023,Low
+Extended,C(postcode_sector)[T.M40 1],4.274171311401814,Low
+Extended,C(postcode_sector)[T.M40 2],2.2297134316946403,Low
+Extended,C(postcode_sector)[T.M40 3],6.045054847155758,Moderate
+Extended,C(postcode_sector)[T.M40 5],3.33709255895625,Low
+Extended,C(postcode_sector)[T.M40 7],4.750701703736356,Low
+Extended,C(postcode_sector)[T.M40 8],1.4940478061944484,Low
+Extended,C(postcode_sector)[T.M40 9],3.2382821980697463,Low
+Extended,C(postcode_sector)[T.M7 4],1.338431762650583,Low
+Extended,C(postcode_sector)[T.M8 0],3.4568283948960317,Low
+Extended,C(postcode_sector)[T.M8 4],4.075010719681766,Low
+Extended,C(postcode_sector)[T.M8 5],3.1490581402811397,Low
+Extended,C(postcode_sector)[T.M8 8],2.2313877215828453,Low
+Extended,C(postcode_sector)[T.M8 9],1.4017966343741266,Low
+Extended,C(postcode_sector)[T.M9 0],3.235776932497997,Low
+Extended,C(postcode_sector)[T.M9 4],3.9363066353934695,Low
+Extended,C(postcode_sector)[T.M9 5],1.9018939899202818,Low
+Extended,C(postcode_sector)[T.M9 6],4.5779652685201295,Low
+Extended,C(postcode_sector)[T.M9 7],4.872956784882272,Low
+Extended,C(postcode_sector)[T.M9 8],5.657438117065713,Moderate
+Extended,C(postcode_sector)[T.SK4 3],1.0292421462412646,Low
+Extended,C(postcode_sector)[T.WA15 0],1.0155060202464299,Low
+Extended,C(postcode_sector)[T.WA15 7],1.2055790507640787,Low
+Extended,C(sale_year)[T.2022],1.5464680903933434,Low
+Extended,C(sale_year)[T.2023],1.5525857717009601,Low
+Extended,C(sale_year)[T.2024],1.6004609411736426,Low
+Extended,C(sale_year)[T.2025],1.5885616359598667,Low
+Extended,C(sale_month)[T.2],1.8983952546371259,Low
+Extended,C(sale_month)[T.3],2.220142823394698,Low
+Extended,C(sale_month)[T.4],1.8220163706039805,Low
+Extended,C(sale_month)[T.5],1.9998443052944088,Low
+Extended,C(sale_month)[T.6],2.1243205419784785,Low
+Extended,C(sale_month)[T.7],1.929020049159785,Low
+Extended,C(sale_month)[T.8],2.025052938542474,Low
+Extended,C(sale_month)[T.9],2.1084564433527917,Low
+Extended,C(sale_month)[T.10],1.9859127003738355,Low
+Extended,C(sale_month)[T.11],1.9893285550194,Low
+Extended,C(sale_month)[T.12],1.968806964084711,Low
+Extended,total_floor_area_sqm,2.1501718408445214,Low
+Extended,rooms_model,2.6471297046175035,Low
+Extended,habitable_rooms_missing,871.6924743894767,High
+Extended,new_build,4.548551727468511,Low
+Extended,epc_score,2.1015545805557467,Low
