@@ -33,9 +33,9 @@ The study follows a quantitative, observational research design using 24,702 res
 - **H1:** Higher EPC energy-efficiency scores are positively associated with residential sale prices after controlling for relevant property characteristics.
 - **H2:** Incorporating EPC-derived characteristics improves the explanatory power and out-of-sample predictive accuracy of the baseline hedonic model.
 
-## Data Sources
+## Data Sources and Licensing
 
-The research uses two official UK administrative data sources:
+The research uses two official UK administrative datasets downloaded between 14 and 15 November 2026.
 
 ### 1. HM Land Registry – Price Paid Data
 
@@ -47,8 +47,15 @@ Provides residential property transaction information, including:
 - Postcodes
 - Tenure classifications
 - New-build status
+- Administrative district
 
-Source: https://www.gov.uk/government/statistical-data-sets/price-paid-data-downloads
+**Publisher:** HM Land Registry  
+**Data period:** 2021–2025  
+**Download period:** 14–15 November 2026  
+**Original records:** 5,145,851 (historical extraction summary)  
+**Licence:** Open Government Licence v3.0, subject to additional third-party licensing restrictions.
+
+**Official source:** https://www.gov.uk/government/statistical-data-sets/price-paid-data-yearly-file
 
 ### 2. Domestic Energy Performance Certificate Data
 
@@ -62,7 +69,19 @@ Provides residential energy-efficiency and structural property information, incl
 - Building form
 - EPC lodgement dates
 
-Source: https://epc.opendatacommunities.org/
+**Publisher:** Ministry of Housing, Communities and Local Government (MHCLG)  
+**Data period:** 2011–2025  
+**Download period:** 14–15 November 2026  
+**Original records:** 271,252  
+**Local authority:** Manchester (E08000003)  
+**Licence:** Open Government Licence v3.0 for non-address data, subject to additional licensing restrictions on address-related information.
+
+**Official source:** https://get-energy-performance-data.communities.gov.uk/
+
+### Data Licensing and Availability
+
+Raw address-level datasets and private matching records are not publicly redistributed due to applicable licensing and data-protection considerations. The original datasets are retained for verification, subject to applicable access and licensing requirements.
+
 
 ## Dataset Overview
 
