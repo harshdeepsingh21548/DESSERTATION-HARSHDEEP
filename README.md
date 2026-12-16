@@ -362,11 +362,12 @@ These visualisations support the interpretation and evaluation of the statistica
 
 ## Research Reproducibility
 
-This repository supports transparency and reproducibility by providing the linked analytical dataset, preprocessing stages, feature-engineered datasets, Python analysis script and research outputs.
+This repository supports transparency and reproducibility by providing the linked analytical dataset, original data extraction scripts, original and audited record-linkage scripts, preprocessing procedures, statistical analysis code and research outputs.
 
-The analytical workflow documents data preparation decisions, model specifications, statistical diagnostics, robustness checks and predictive evaluation procedures.
+The dataset construction scripts document geographical selection, residential transaction eligibility, address normalisation, EPC certificate validity checks and property-type compatibility.
 
-The included linked dataset provides the starting point for reproducing the statistical analysis. Independent verification of the original data acquisition and record-linkage stages requires the corresponding source extracts and matching logs.
+Re-execution of the linkage procedure using the filtered residential transactions and original EPC records reproduced the initial linked dataset of 24,704 transactions. The original raw datasets have been supplied separately to the  supervisor for verification.
+
 
 ## Research Limitations
 
