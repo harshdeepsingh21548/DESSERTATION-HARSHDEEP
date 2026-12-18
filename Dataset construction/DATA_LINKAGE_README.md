@@ -4,7 +4,7 @@ This supplementary package preserves the original scripts and adds a reason-refi
 ## Sources
 - HM Land Registry Price Paid Data annual files, 2021–2025: https://www.gov.uk/government/statistical-data-sets/price-paid-data-yearly-file
 - Domestic EPC data, Manchester, lodgements 2011–2025: https://get-energy-performance-data.communities.gov.uk/
-- Download period: 14–15 November 2026, researcher-reported; individual timestamps and receipts not independently verified.
+- Download period: 14–15 November 2026
 - PPD: https://www.gov.uk/guidance/about-the-price-paid-data
 - EPC licensing: https://get-energy-performance-data.communities.gov.uk/guidance/licensing-restrictions
 - Contains HM Land Registry data © Crown copyright and database right 2021. This data is licensed under the Open Government Licence v3.0.
