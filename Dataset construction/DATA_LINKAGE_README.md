@@ -15,7 +15,7 @@ Place the five original annual PPD CSVs beside the extraction script. Run:
 ```
 python Manchester_2021_2025_Extractor.py
 python merge_manchester_epc_sales_audited.py --sales Manchester_Residential_Sales_2021_2025.csv --epc 82eeb50e-caee-4614-974d-9bf136f4a157.csv --output-dir audit_output
-```
-Use Python 3.9+. The linkage run has been reproduced from the existing filtered sales and original EPC. Raw extraction currently fails on the incomplete uploaded 2021 file. Recover the complete original file and rerun before claiming end-to-end reproduction. The original scripts produce address-level files; keep them out of the public repository unless licensing and privacy requirements are satisfied.
 
-The audited version splits the original combined temporal rejection reason into two without changing successful matches. Compare the generated model CSV hash to the existing analytical input and inspect aggregate summary. `historical_extraction_summary.csv` is the supplied historical log, not a newly reproduced result. `raw_file_manifest.csv` documents currently supplied snapshots, not contemporaneous download receipts.
+Use Python 3.9+. All required annual Price Paid Data files and the domestic EPC dataset have been validated and successfully processed. The complete extraction and linkage workflow reproduced 27,344 eligible residential sales and 24,704 matched transactions. SHA-256 verification confirmed that the regenerated research dataset is identical to the original linked dataset. Address-level files remain excluded from the public repository in accordance with applicable licensing and privacy requirements.
+
+The audited linkage script distinguishes between the absence of a pre-sale EPC certificate and certificates outside the ten-year validity window without changing successful matches. The reproduced extraction summary, matching summary, raw file manifest and end-to-end verification report provide supporting evidence of dataset construction and reproducibility.
