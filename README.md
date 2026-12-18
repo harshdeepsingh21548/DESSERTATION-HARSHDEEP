@@ -366,8 +366,7 @@ This repository supports transparency and reproducibility by providing the linke
 
 The dataset construction scripts document geographical selection, residential transaction eligibility, address normalisation, EPC certificate validity checks and property-type compatibility.
 
-Re-execution of the linkage procedure using the filtered residential transactions and original EPC records reproduced the initial linked dataset of 24,704 transactions. The original raw datasets have been supplied separately to the  supervisor for verification.
-
+All five annual Price Paid Data files and the domestic EPC source dataset have been validated. The complete extraction and record-linkage workflow was successfully reproduced, generating 27,344 eligible residential transactions and 24,704 matched records, with a matching rate of 90.35%. The regenerated research dataset is identical to the original linked dataset, as confirmed through SHA-256 verification.
 
 ## Research Limitations
 
