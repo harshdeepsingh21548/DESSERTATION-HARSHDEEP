@@ -1,0 +1,26 @@
+﻿Metric,Value
+Source,HM Land Registry Price Paid Data + Domestic EPC
+Area,Manchester local authority (not Greater Manchester)
+Sales dates,2021-01-01 to 2025-12-31
+EPC lodgement dates,2011-01-01 to 2025-12-31
+Match criteria,Same postcode + exact normalized property address
+EPC selection,"Latest lodged on/before sale, up to 10 calendar years old"
+EPC rows in source,271252
+"EPC rows at sales postcodes, date-filtered",185758
+sales_total,27344
+matched_valid_epc,24704
+model_rows,24704
+no_exact_postcode_address_match,1793
+no_pre_sale_certificate,277
+certificate_outside_10_year_window,340
+ambiguous_multiple_uprns_same_latest_day,0
+sale_epc_property_type_mismatch,230
+missing_core_epc_variables,0
+matching_rate_percent,90.35
+
+year,sales,matched,model_rows,unmatched,incomplete
+2021,6741,6008,6008,733,0
+2022,6042,5364,5364,678,0
+2023,4556,4175,4175,381,0
+2024,4995,4579,4579,416,0
+2025,5010,4578,4578,432,0

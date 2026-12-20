@@ -1,0 +1,42 @@
+=== Fresh end-to-end verification ===
+Run started: 2026-12-19 15:59:12 PKT
+Python 3.12.16
+$ python Manchester_2021_2025_Extractor.py
+2021: source 1,282,171 | Manchester 9,340 | standard residential 6,741
+2022: source 1,077,406 | Manchester 8,274 | standard residential 6,042
+2023: source 861,782 | Manchester 6,452 | standard residential 4,556
+2024: source 932,214 | Manchester 7,255 | standard residential 4,995
+2025: source 992,278 | Manchester 7,138 | standard residential 5,010
+Saved all Manchester records: /workspace/scratch/d777057811cd/rerun/Manchester_House_Prices_2021_2025.csv
+Saved standard residential records: /workspace/scratch/d777057811cd/rerun/Manchester_Residential_Sales_2021_2025.csv
+Saved annual summary: /workspace/scratch/d777057811cd/rerun/Manchester_2021_2025_Summary.csv
+Duplicate transaction IDs among Manchester rows: 0
+Manchester PPD category counts: {'A': 27345, 'B': 11114}
+Manchester property type counts: {'S': 8853, 'T': 11288, 'F': 15031, 'O': 2017, 'D': 1270}
+Note: keep the address-level files private; do not publish raw addresses on GitHub.
+$ python merge_manchester_epc_sales_audited.py --sales Manchester_Residential_Sales_2021_2025.csv --epc 82eeb50e-caee-4614-974d-9bf136f4a157.csv --output-dir audit_output
+Sales: Manchester_Residential_Sales_2021_2025.csv
+EPC:   82eeb50e-caee-4614-974d-9bf136f4a157.csv
+Manchester sales in 2021-2025: 27344
+EPC rows available at sales postcodes: 185758
+
+DONE
+Total sales: 27344
+Address + time + property-type matched: 24704
+Final research model rows: 24704
+Match rate: 90.35%
+Final analysis CSV: /workspace/scratch/d777057811cd/rerun/audit_output/Manchester_Final_Research_Dataset_2021_2025.csv
+Private audit CSV: /workspace/scratch/d777057811cd/rerun/audit_output/Manchester_Matched_Audit_PRIVATE.csv
+Unmatched review: /workspace/scratch/d777057811cd/rerun/audit_output/Manchester_Unmatched_Review_PRIVATE.csv
+Manual check sample: /workspace/scratch/d777057811cd/rerun/audit_output/Manchester_100_Manual_Checks_PRIVATE.csv
+Summary: /workspace/scratch/d777057811cd/rerun/audit_output/Manchester_Match_Summary.csv
+IMPORTANT: do not post *_PRIVATE.csv files publicly; they contain addresses/UPRNs.
+=== Comparison against previously supplied outputs ===
+3963602b20f473e5e6608e441bf78d5469aeb4b91ad84abb83ddbe3c85a4b7be  ../Manchester_2021_2025_Summary.csv
+3963602b20f473e5e6608e441bf78d5469aeb4b91ad84abb83ddbe3c85a4b7be  Manchester_2021_2025_Summary.csv
+f08f921813f87935db80dc0f8539226e8c95946feee7e933bce9aaf38be685c2  ../Manchester_Residential_Sales_2021_2025.csv
+f08f921813f87935db80dc0f8539226e8c95946feee7e933bce9aaf38be685c2  Manchester_Residential_Sales_2021_2025.csv
+a773f2f671627edf142d6f938016cd27d6b154eeb93b8fa6d545f65e81537250  ../Manchester_Final_Research_Dataset_2021_2025(3).csv
+a773f2f671627edf142d6f938016cd27d6b154eeb93b8fa6d545f65e81537250  audit_output/Manchester_Final_Research_Dataset_2021_2025.csv
+PASS: all three historical outputs are byte-identical.
+Run completed: 2026-12-19 15:59:35 PKT
