@@ -2,7 +2,7 @@
 
 ## Verification date and scope
 
-19 December 2026 (PKT). This is a fresh, recorded execution of the original extraction script and revised audited linkage script, not a reconstructed console log from the 18 December run. All five annual Price Paid files and the domestic EPC extract were recovered from the previously supplied research files. Each raw file SHA-256 and byte count matches the manifest generated on 18 December. The actual download source/date of the 2021 replacement must be confirmed by the researcher; the file supplied on 18 December is the one used here.
+19 December 2026 (PKT). This is a fresh, recorded execution of the original extraction script and revised audited linkage script, not a reconstructed console log from the 18 December run. All five annual Price Paid files and the domestic EPC extract were recovered from the previously supplied research files. Each raw file SHA-256 and byte count matches the manifest generated on 18 December. The researcher confirmed that the replacement 2021 Price Paid Data file was downloaded directly from the official HM Land Registry website on 18 December 2026.
 
 ## Commands
 
