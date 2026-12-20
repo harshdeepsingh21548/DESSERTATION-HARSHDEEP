@@ -51,7 +51,7 @@ Provides residential property transaction information, including:
 
 **Publisher:** HM Land Registry  
 **Data period:** 2021–2025  
-**Download period:** 14–15 November 2026  
+**Download period:** 14–15 November 2026; replacement 2021 file downloaded on 18 December 2026.
 **Original records:** 5,145,851 (historical extraction summary)  
 **Licence:** Open Government Licence v3.0, subject to additional third-party licensing restrictions.
 
