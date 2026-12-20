@@ -35,7 +35,7 @@ The study follows a quantitative, observational research design using 24,702 res
 
 ## Data Sources and Licensing
 
-The research uses two official UK administrative datasets downloaded between 14 and 15 November 2026.
+The original datasets were downloaded between 14 and 15 November 2026. The complete 2021 Price Paid Data file used for end-to-end verification was downloaded on 18 December 2026.
 
 ### 1. HM Land Registry – Price Paid Data
 
